@@ -1,3 +1,5 @@
+import { useState, useEffect } from "react";
+
 function Home() {
  const [books, setBooks] = useState([]);
   const [loading, setLoading] = useState(true);
@@ -23,7 +25,7 @@ function Home() {
       <div className="Header"> Library </div>
 
       <div className="BookList"> 
-     <table border="1" style={{ width: '100%', borderCollapse: 'collapse' }}>
+       <table border="1" style={{ width: '100%', borderCollapse: 'collapse' }}>
           <thead>
             <tr>
               <th>Cover</th>
